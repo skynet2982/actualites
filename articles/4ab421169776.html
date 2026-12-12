@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101214">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="manifest" href="../manifest.json">
+    <title>Alerte NSA, Microsoft s'aligne sur Chrome et donne trois mois aux sites web pour changer de certificat — Actualités</title>
+    <link type="text/css" rel="stylesheet" href="../styles.css" media="all">
+  </head>
+  <body>
+    <main class="container mb-3" style="max-width: 700px;">
+      <p style="margin-top: 1rem;"><a href="../index.html">&larr; Retour aux actualités</a></p>
+      <article>
+        <h1>Alerte NSA, Microsoft s'aligne sur Chrome et donne trois mois aux sites web pour changer de certificat</h1>
+        
+        <p class="small"><a rel="noopener" target="_blank" href="https://www.clubic.com/actualite-642973-alerte-nsa-microsoft-s-aligne-sur-chrome-et-donne-trois-mois-aux-sites-web-pour-changer-de-certificat.html">Voir l'article original</a></p>
+        <hr>
+        <div class="article-content"><div id="readability-page-1" class="page"><div><p>Reste à prouver l'identité du site, ce que ce chiffrement ne garantit pas. Pour cela, Microsoft prépare les Merkle Tree Certificates (MTC), attendus dans Edge début 2027.</p><p>Aujourd'hui, l'autorité de certification fonctionne comme un notaire qui apposerait son tampon sur chaque certificat. Le site présente ce certificat tamponné à votre navigateur, qui vérifie la signature. Le problème, c'est que les futurs tampons résistant au quantique pèsent environ 40 fois plus lourd, selon Cloudflare, et qu'une connexion sécurisée typique en transporte déjà cinq. Cela fait beaucoup de papier à trimballer à chaque visite.</p><p>Les MTC changent la méthode. Le notaire ne tamponne plus chaque certificat. Il les consigne tous dans un grand registre public, où chaque page reçoit une empreinte (un résumé numérique unique, qui change dès qu'on modifie une virgule). Les empreintes de deux pages voisines sont fusionnées en une nouvelle, puis ces empreintes sont à leur tour fusionnées deux à deux, jusqu'à n'en obtenir qu'une seule, au sommet de l'arbre. Seule celle-là reçoit le tampon. Un tiers indépendant surveille le registre et vérifie que rien n'a été modifié en douce, car la moindre retouche d'une page ferait changer l'empreinte du sommet.</p><p>Pour prouver son identité, le site n'a donc plus à présenter un lourd tampon. Il montre sa page et les quelques empreintes voisines qui permettent de remonter jusqu'au sommet, soit moins d'un kilo-octet. Le navigateur refait le calcul et le compare au sommet tamponné. Encore faut-il qu'il connaisse déjà ce sommet, que les navigateurs récupèrent via des mises à jour régulières. Dans le cas contraire, le site retombe sur un certificat classique, plus lourd.</p><p>Fin septembre, <a href="https://www.clubic.com/actualite-631972-cloudflare-veut-signer-lui-meme-les-certificats-du-web-et-vise-deja-l-apres-quantique.html">nous expliquions</a> que Cloudflare visait ces certificats début 2027.</p></div></div></div>
+      </article>
+    </main>
+  </body>
+  </html>

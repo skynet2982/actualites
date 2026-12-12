@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101214">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="manifest" href="../manifest.json">
+    <title>Mise à jour Windows à installer : Microsoft corrige 1 327 failles, deux sont déjà exploitées — Actualités</title>
+    <link type="text/css" rel="stylesheet" href="../styles.css" media="all">
+  </head>
+  <body>
+    <main class="container mb-3" style="max-width: 700px;">
+      <p style="margin-top: 1rem;"><a href="../index.html">&larr; Retour aux actualités</a></p>
+      <article>
+        <h1>Mise à jour Windows à installer : Microsoft corrige 1 327 failles, deux sont déjà exploitées</h1>
+        <p style="color: var(--bs-gray-600, #6c757d);">Jean Mouchet</p>
+        <p class="small"><a rel="noopener" target="_blank" href="https://selectra.info/telecom/actualites/marche/microsoft-failles-windows-2026-deux-attaques">Voir l'article original</a></p>
+        <hr>
+        <div class="article-content"><div id="readability-page-1" class="page"><div id="actu-article-main" data-next-url="https://selectra.info/telecom/actualites/marche/meta-twin-whatsapp-2026-assistant-ia-exclu?format=centered" data-article-url="https://selectra.info/telecom/actualites/marche/microsoft-failles-windows-2026-deux-attaques" data-article-title="Mise à jour Windows à installer : Microsoft corrige 1 327 failles, deux sont déjà exploitées">
+                        <p>Le <strong>Patch Tuesday de décembre 2026</strong>, déployé les 8 et 9 décembre, corrige <strong>plus de 1 300 failles</strong> dans les produits Microsoft, dont deux font l'objet d'attaques actives chez des entreprises. Pour un particulier, le risque immédiat est limité&nbsp;: les deux failles exploitées ciblent des serveurs professionnels, pas votre PC. L'action à faire tient en un geste.</p>
+
+<h2 id="deux-failles-deja-exploitees-mais-pas-sur-votre-pc">Deux failles déjà exploitées, mais pas sur votre PC</h2>
+
+<p>Ce Patch Tuesday corrige environ <strong>1 327 failles</strong>, dont 105 classées critiques. C'est le 2e plus grand correctif de l'histoire de Microsoft, après le record d'octobre 2026 et ses 1 407 failles. Parmi elles, quatre sont des zero-days&nbsp;: des failles découvertes avant qu'un correctif existe.</p>
+
+<p>Deux de ces zero-days sont activement exploitées. La première, <strong><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693" rel="nofollow noopener">CVE-2026-145693</a></strong>, touche Microsoft Exchange Server&nbsp;: elle permet à un pirate d'injecter du code malveillant dans la messagerie web des entreprises (note de gravité CVSS&nbsp;: 9,3 sur 10, où 10 correspond au niveau le plus critique). Aucun correctif n'existe encore pour elle&nbsp;; Microsoft a mis en place une atténuation automatique via son service EEMS (un mécanisme de protection cloud qui applique des règles de blocage à distance). La seconde, <strong><a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934" rel="nofollow noopener">CVE-2026-139934</a></strong>, visait Azure API Management, un service cloud d'entreprise&nbsp;; elle a été corrigée le 19 novembre 2026 (note de gravité CVSS&nbsp;: 9,8 sur 10).</p>
+
+<p>Ces deux failles touchent des infrastructures d'entreprise&nbsp;: serveurs Exchange et services Azure. Un PC de particulier, qu'il tourne sous Windows 10 ou Windows 11, n'est pas concerné par ces attaques en cours.</p>
+
+<div data-encart="telecom-actu">
+            
+
+            <div>
+                
+                                    <p><span><span>
+    <span>
+                    
+                
+    </span>
+        </span>
+<span>Expert disponible</span></span></p><p>Vous cherchez une meilleure box ou un forfait mobile adapté&nbsp;?</p>
+                                    <p>Un conseiller Selectra compare gratuitement les offres pour vous aider à payer moins cher.</p>
+                            </div>
+
+                            <ul>
+                                            <li><span></span><span>Service gratuit Selectra</span></li>
+                                            <li><span></span><span>Sans engagement</span></li>
+                                                                <li><span></span><span>Réponse immédiate</span></li>
+                        <li><span></span><span>Conseil personnalisé</span></li>
+                                    </ul>
+            
+            <div>
+                <p>
+                    
+                                            <span>Appelez maintenant</span>
+                        <span>On vous rappelle</span>
+                                        
+                </p>
+                
+            </div>
+        </div>
+
+<h2 id="un-seul-geste-pour-les-particuliers-installer-kb5135566">Un seul geste pour les particuliers&nbsp;: installer KB5135566</h2>
+
+<p>Les 802 failles corrigées côté Windows restent à traiter. Pour un particulier sous Windows 11 (versions 24H2, 25H2 ou 26H2), la mise à jour à installer est la <a href="https://support.microsoft.com/fr-fr/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update" rel="nofollow noopener">KB5135566</a>. Elle s'installe depuis <strong>Paramètres &gt; Windows Update</strong>. Elle n'est pas urgente au sens des attaques en cours, mais elle ferme des centaines de failles qui pourraient être exploitées à l'avenir.</p>
+
+<p>Deux autres zero-days ont été divulgués sans être encore exploités. La faille CVE-2026-135312 permet à une personne ayant un accès physique au PC de contourner l'écran de verrouillage de Windows 11. La faille CVE-2026-20961 vise Entra Connect, un outil d'administration cloud utilisé par les entreprises. Ces deux failles ne menacent pas les usages courants d'un <a href="https://selectra.info/telecom">foyer connecté</a>.</p>
+
+<p>Cette vague de correctifs s'inscrit dans une tendance visible depuis juillet 2026. Le <a href="https://selectra.info/telecom/actualites/marche/microsoft-patch-record-570-failles-securite-windows">Patch Tuesday de juillet</a> avait déjà établi un record avec 570 failles corrigées&nbsp;; octobre 2026 a porté le total à 1 407. L'escalade est rapide&nbsp;: en cinq mois, le volume des correctifs a plus que doublé.</p>
+
+
+
+
+
+
+<div data-encart="telecom-actu">
+            
+
+            <div>
+                
+                                    <p><span><span>
+    <span>
+                    
+                
+    </span>
+        </span>
+<span>Expert disponible</span></span></p><p>Votre connexion à la maison est-elle assez rapide et sécurisée&nbsp;?</p>
+                                    <p>Un conseiller Selectra compare gratuitement les offres pour vous aider à payer moins cher.</p>
+                            </div>
+
+                            <ul>
+                                            <li><span></span><span>Service gratuit Selectra</span></li>
+                                            <li><span></span><span>Sans engagement</span></li>
+                                                                <li><span></span><span>Réponse immédiate</span></li>
+                        <li><span></span><span>Conseil personnalisé</span></li>
+                                    </ul>
+            
+            <div>
+                <p>
+                    
+                                            <span>Appelez maintenant</span>
+                        <span>On vous rappelle</span>
+                                        
+                </p>
+                
+            </div>
+        </div>
+
+<p>Pour les entreprises, la situation est plus tendue&nbsp;: Exchange Server reste exposé jusqu'à la publication d'un correctif officiel. La seule protection disponible est l'atténuation automatique déployée par Microsoft, insuffisante face à une exposition directe sur Internet. Microsoft n'a pas encore communiqué de calendrier pour ce correctif.</p>
+
+<div data-encart="telecom-actu">
+            
+
+            <div>
+                
+                                    <p><span><span>
+    <span>
+                    
+                
+    </span>
+        </span>
+<span>Expert disponible</span></span></p><p>Comparer les offres de box internet disponibles dans votre rue</p>
+                                    <p>Un conseiller Selectra compare gratuitement les offres pour vous aider à payer moins cher.</p>
+                            </div>
+
+                            <ul>
+                                            <li><span></span><span>Service gratuit Selectra</span></li>
+                                            <li><span></span><span>Sans engagement</span></li>
+                                                                <li><span></span><span>Réponse immédiate</span></li>
+                        <li><span></span><span>Conseil personnalisé</span></li>
+                                    </ul>
+            
+            <div>
+                <p>
+                    
+                                            <span>Appelez maintenant</span>
+                        <span>On vous rappelle</span>
+                                        
+                </p>
+                
+            </div>
+        </div>
+        </div></div></div>
+      </article>
+    </main>
+  </body>
+  </html>
