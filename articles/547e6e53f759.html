@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101214">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="manifest" href="../manifest.json">
+    <title>Microsoft face à une vague de piratages mondiale : les failles s’accumulent — Actualités</title>
+    <link type="text/css" rel="stylesheet" href="../styles.css" media="all">
+  </head>
+  <body>
+    <main class="container mb-3" style="max-width: 700px;">
+      <p style="margin-top: 1rem;"><a href="../index.html">&larr; Retour aux actualités</a></p>
+      <article>
+        <h1>Microsoft face à une vague de piratages mondiale : les failles s’accumulent</h1>
+        <p style="color: var(--bs-gray-600, #6c757d);">Thomas Lazzaroni</p>
+        <p class="small"><a rel="noopener" target="_blank" href="https://www.cyberattaque.org/microsoft-face-a-une-vague-de-piratages-mondiale-les-failles-saccumulent/">Voir l'article original</a></p>
+        <hr>
+        <div class="article-content"><div id="readability-page-1" class="page"><div>
+					
+<p>La situation s’aggrave autour des serveurs Microsoft. Alors que la vulnérabilité critique NemesIIS fait l’objet d’une exploitation massive depuis le 9 décembre 2026, Microsoft vient de publier un nouveau correctif de sécurité exceptionnel pour une autre faille déjà exploitée par des pirates. Dans le même temps, Cloudflare multiplie les mises à jour d’urgence de ses protections, tandis que les chercheurs recensent plusieurs milliers de serveurs impactés et une surface d’exposition mondiale considérable.</p>
+
+
+
+<p>En l’espace de quelques jours, trois vulnérabilités touchant les technologies web de Microsoft ont été rendues publiques. Deux d’entre elles font déjà l’objet d’une exploitation confirmée. Leur découverte et la rapidité avec laquelle les cybercriminels se sont emparés de ces failles placent désormais de nombreuses organisations dans une véritable course contre la montre.</p>
+
+
+
+<h2>Microsoft publie un nouveau correctif en urgence</h2>
+
+
+
+<p>Ce jeudi 10 décembre 2026, Microsoft a annoncé la publication d’une mise à jour de sécurité en dehors de son calendrier mensuel habituel pour corriger une nouvelle vulnérabilité affectant Internet Information Services (IIS), son serveur web utilisé pour héberger des sites internet, des applications professionnelles et de nombreux services d’entreprise.</p>
+
+
+
+<p>Référencée sous le numéro <strong>CVE-2026-105519</strong> et présentant un score de criticité CVSS de 8,1 sur 10, cette vulnérabilité permet à un attaquant non authentifié de contourner certaines restrictions d’accès aux applications hébergées sur un serveur IIS.</p>
+
+
+
+<p>Selon la configuration du système ciblé, son exploitation peut conduire à l’accès à des informations confidentielles, à l’utilisation de fonctionnalités normalement protégées, à une interruption de service ou encore à l’exécution de code à distance.</p>
+
+
+
+<p>Microsoft a confirmé auprès de <a href="https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/" rel="noreferrer noopener">Reuters</a> avoir découvert cette nouvelle vulnérabilité au cours de ses investigations sur NemesIIS. L’entreprise a également confirmé que la faille était déjà activement exploitée, justifiant la publication anticipée d’un correctif.</p>
+
+
+
+<p>Cette décision intervient seulement deux jours après le traditionnel Patch Tuesday de décembre. Microsoft demande désormais à ses clients de procéder rapidement aux mises à jour, en donnant la priorité aux serveurs accessibles depuis Internet et à ceux hébergeant des applications sensibles ou essentielles à leur activité.</p>
+
+
+
+<h2>Plus de 3 200 serveurs déjà impactés par NemesIIS</h2>
+
+
+
+<p>Le 9 décembre, Cyberattaque.org alertait déjà sur <a href="https://www.cyberattaque.org/nemesiis-cve-2026-142748-faille-microsoft-exploitation-massive/">NemesIIS (CVE-2026-142748)</a>, une vulnérabilité critique notée 9,8 sur 10 permettant l’exécution de code à distance sans authentification sur des serveurs Microsoft utilisant IIS et ASP.NET classique.</p>
+
+
+
+<p>Depuis cette première alerte, le nombre de systèmes impactés a considérablement augmenté.</p>
+
+
+
+<p>Selon la dernière actualisation des chercheurs en cybersécurité de <a href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet" rel="noreferrer noopener">Huntress</a>, publiée le 10 décembre à 22 h 16, heure française, <strong>3 247 serveurs répartis au sein d’environ 2 945 organisations</strong> ont déjà été impactés par des activités d’exploitation de NemesIIS dans leur périmètre de surveillance.</p>
+
+
+
+<p>La progression des chiffres témoigne de la rapidité de cette campagne d’attaques :</p>
+
+
+
+<ul>
+<li><strong>9 décembre :</strong> 532 serveurs impactés au sein d’environ 465 organisations.</li>
+
+
+
+<li><strong>10 décembre, 3 h 30 :</strong> 2 261 serveurs impactés.</li>
+
+
+
+<li><strong>10 décembre, 15 h 30 :</strong> 3 004 serveurs impactés au sein de 2 724 organisations.</li>
+
+
+
+<li><strong>10 décembre, 22 h 16 :</strong> 3 247 serveurs impactés au sein d’environ 2 945 organisations.</li>
+</ul>
+
+
+
+<p>Ces chiffres ne correspondent toutefois qu’aux systèmes visibles par Huntress. Ils ne constituent pas un recensement exhaustif des attaques à l’échelle mondiale, ni un bilan des compromissions réussies pour chacun de ces serveurs.</p>
+
+
+
+<p>Les chercheurs ont néanmoins déjà observé des opérations malveillantes consécutives à des exploitations réussies, notamment des tentatives de vol d’identifiants, l’installation de portes dérobées et le déploiement de logiciels de minage de cryptomonnaies.</p>
+
+
+
+<p>À ce stade, Huntress précise ne pas avoir identifié d’exploitation de la nouvelle CVE-2026-105519 chez ses propres clients. Les chiffres précédents concernent donc uniquement NemesIIS et non l’ensemble des vulnérabilités révélées cette semaine.</p>
+
+
+
+<figure><img decoding="async" width="666" height="1024" src="https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4664-666x1024.jpeg" alt="Serveurs touches en france" srcset="https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4664-666x1024.jpeg 666w, https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4664-195x300.jpeg 195w, https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4664-768x1181.jpeg 768w, https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4664-999x1536.jpeg 999w, https://www.cyberattaque.org/wp-content/uploads/2026/12/IMG_4664.jpeg 1320w" sizes="(max-width: 666px) 100vw, 666px"></figure>
+
+
+
+<h2>Près de 1,5 million de serveurs potentiellement concernés dans le monde</h2>
+
+
+
+<p>Au-delà des attaques déjà observées, c’est l’étendue de la surface d’exposition qui suscite une inquiétude particulière.</p>
+
+
+
+<p>La société américaine Censys, spécialisée dans la cartographie des infrastructures accessibles sur Internet, a recensé le 9 décembre environ <strong>2,03 millions de serveurs Microsoft IIS exposés sur Internet</strong>.</p>
+
+
+
+<p>Parmi eux, près de <strong>1,49 million utilisent ASP.NET classique</strong>, la technologie directement concernée par NemesIIS. Cela représente près des trois quarts des serveurs IIS identifiés par Censys.</p>
+
+
+
+<p>Si ces infrastructures entrent dans le périmètre potentiel de la vulnérabilité, cela ne signifie pas qu’elles sont toutes vulnérables, non corrigées ou compromises. Leur niveau d’exposition réel dépend notamment des versions installées, des configurations et des mises à jour de sécurité appliquées.</p>
+
+
+
+<p>Censys a également mis en ligne un <a href="https://nemesiis.censys.io/" rel="noreferrer noopener">observatoire mondial</a> actualisé toutes les heures, permettant de suivre la progression de l’installation des correctifs sur les infrastructures dont la version peut être identifiée à distance.</p>
+
+
+
+<p>La France est loin d’être épargnée. Ce vendredi 11 décembre au matin, les données consultées par Cyberattaque.org font état de 16 700 serveurs initialement identifiés comme non corrigés sur le territoire français. Parmi eux, seuls 2 209 ont depuis été détectés comme corrigés, soit 13,2 %.</p>
+
+
+
+<p>Ces premières statistiques illustrent l’écart entre la vitesse d’exploitation des vulnérabilités par les cybercriminels et celle du déploiement des correctifs au sein des organisations.</p>
+
+
+
+<h2>Cloudflare déploie deux mises à jour d’urgence en 24 heures</h2>
+
+
+
+<p>Face à la menace, Microsoft n’est pas le seul acteur à se mobiliser. Cloudflare, dont les services permettent notamment de protéger les sites internet contre les attaques informatiques, a publié deux mises à jour d’urgence de son pare-feu applicatif (WAF) les 8 et 9 décembre 2026.</p>
+
+
+
+<p>Une <a href="https://developers.cloudflare.com/changelog/post/2026-12-08-emergency-waf-release/" rel="noreferrer noopener">première mise à jour</a>, déployée le 8 décembre, a introduit de nouvelles règles de détection destinées à identifier certaines tentatives d’injection de code.</p>
+
+
+
+<p>Le lendemain, Cloudflare a publié une <a href="https://developers.cloudflare.com/changelog/post/2026-12-09-emergency-waf-release/" rel="noreferrer noopener">seconde mise à jour d’urgence</a>, renforçant ses protections contre NemesIIS et introduisant de nouvelles règles visant une autre vulnérabilité, baptisée iis2bleed (CVE-2026-145705).</p>
+
+
+
+<p>Ces protections ont été intégrées aux ensembles de règles gratuits et commerciaux de Cloudflare.</p>
+
+
+
+<p>Elles constituent une ligne de défense supplémentaire pour les infrastructures concernées, mais ne remplacent en aucun cas l’installation des correctifs Microsoft. Des variantes d’attaques peuvent notamment échapper aux mécanismes de filtrage.</p>
+
+
+
+<p>Les deux mises à jour de Cloudflare ne mentionnent par ailleurs pas explicitement la nouvelle vulnérabilité CVE-2026-105519 annoncée le 10 décembre.</p>
+
+
+
+<h2>Trois vulnérabilités révélées en quelques jours</h2>
+
+
+
+<p>La succession de ces découvertes met en lumière plusieurs faiblesses distinctes au sein des technologies utilisées par les infrastructures web de Microsoft.</p>
+
+
+
+<ul>
+<li><strong>CVE-2026-142748 (NemesIIS) – CVSS 9,8 :</strong> vulnérabilité permettant l’exécution de code à distance sans authentification dans ASP.NET classique. Activement exploitée, elle a été corrigée le 8 décembre.</li>
+
+
+
+<li><strong>CVE-2026-145705 (iis2bleed) – CVSS 7,5 :</strong> vulnérabilité affectant HTTP.sys, susceptible de permettre la divulgation d’informations sensibles et, dans certaines configurations, de conduire à une compromission plus importante. Un correctif est disponible depuis le 8 décembre. Son exploitation dans des attaques réelles n’est pas confirmée dans les informations consultées.</li>
+
+
+
+<li><strong>CVE-2026-105519 – CVSS 8,1 :</strong> vulnérabilité affectant IIS et permettant de contourner certaines restrictions d’accès aux applications, avec un risque d’exécution de code à distance. Activement exploitée selon Microsoft, elle fait l’objet du correctif exceptionnel du 10 décembre.</li>
+</ul>
+
+
+
+<p>Ces trois vulnérabilités ne présentent pas les mêmes conditions d’exploitation. Leur coexistence impose néanmoins aux administrateurs de vérifier l’ensemble des mises à jour applicables à leurs infrastructures Windows et .NET Framework.</p>
+
+
+
+<p>Le correctif .NET Framework destiné à NemesIIS ne suffit notamment pas à protéger un serveur contre la nouvelle vulnérabilité CVE-2026-105519.</p>
+
+
+
+<h2>Des infrastructures essentielles au fonctionnement des entreprises</h2>
+
+
+
+<p>Microsoft IIS ne sert pas uniquement à héberger des sites internet. Cette technologie constitue également le socle de nombreuses applications professionnelles, de portails clients, de services d’authentification, d’outils collaboratifs et d’applications métiers.</p>
+
+
+
+<p>Des solutions largement déployées au sein des entreprises et des administrations, notamment Microsoft Exchange Server et SharePoint Server, reposent également sur la plateforme ASP.NET concernée par NemesIIS.</p>
+
+
+
+<p>Une compromission réussie peut ainsi fournir aux cybercriminels un premier accès à une infrastructure informatique, depuis lequel ils peuvent tenter de dérober des informations, récupérer des identifiants, se déplacer vers d’autres systèmes ou préparer une attaque de plus grande ampleur.</p>
+
+
+
+<p>La situation est également préoccupante pour les organisations qui utilisent encore d’anciennes versions de Windows Server. Les chercheurs ont notamment confirmé que Windows Server 2012 et 2012 R2 peuvent être affectés par NemesIIS, alors qu’aucun correctif spécifique n’est actuellement répertorié pour ces versions.</p>
+
+
+
+<h2>Installer les correctifs ne suffit plus nécessairement</h2>
+
+
+
+<p>Dans son bulletin de sécurité actualisé le 10 décembre, le <a href="https://www.cert.europa.eu/publications/security-advisories/2026-024" rel="noreferrer noopener">CERT-EU</a>, chargé de la cybersécurité des institutions européennes, recommande l’installation immédiate des mises à jour Windows et .NET Framework applicables.</p>
+
+
+
+<p>Mais compte tenu de l’exploitation massive déjà observée, la mise à jour des systèmes ne constitue désormais qu’une partie de la réponse à apporter.</p>
+
+
+
+<p>Un serveur ayant été compromis avant l’installation du correctif peut en effet continuer à héberger une porte dérobée ou un logiciel malveillant. Des identifiants et des clés cryptographiques peuvent également avoir été dérobés entre-temps.</p>
+
+
+
+<p>Les organisations concernées sont notamment invitées à :</p>
+
+
+
+<ul>
+<li>Installer l’ensemble des correctifs Windows et .NET Framework applicables.</li>
+
+
+
+<li>Redémarrer les systèmes lorsque cela est nécessaire et vérifier l’installation effective des mises à jour.</li>
+
+
+
+<li>Rechercher d’éventuelles traces de compromission dans les journaux et sur les serveurs.</li>
+
+
+
+<li>Vérifier la présence de fichiers, de processus ou de connexions inhabituels.</li>
+
+
+
+<li>Renouveler les clés cryptographiques, les identifiants et autres secrets potentiellement exposés.</li>
+
+
+
+<li>Isoler les infrastructures vulnérables pour lesquelles aucun correctif n’est disponible.</li>
+
+
+
+<li>Vérifier l’activation des protections supplémentaires proposées par les fournisseurs de pare-feu applicatifs.</li>
+</ul>
+
+
+
+<p>Censys recommande même de considérer comme potentiellement compromis les serveurs restés vulnérables à NemesIIS à partir du 8 décembre, tant qu’une investigation n’a pas permis d’écarter cette hypothèse.</p>
+
+
+
+<h2>Une course contre la montre à l’échelle mondiale</h2>
+
+
+
+<p>L’affaire NemesIIS illustre une nouvelle fois la réduction spectaculaire du délai séparant la publication d’un correctif de sécurité de l’exploitation massive d’une vulnérabilité.</p>
+
+
+
+<p>En moins de trois jours, Microsoft a publié plusieurs correctifs, Cloudflare a renforcé ses protections à deux reprises, les autorités de cybersécurité ont multiplié les alertes et des milliers de serveurs ont déjà été impactés par des activités d’exploitation.</p>
+
+
+
+<p>Alors que près de 1,5 million de serveurs accessibles sur Internet utilisent la technologie concernée par NemesIIS et que les mises à jour restent loin d’être généralisées, l’ampleur réelle des compromissions demeure inconnue.</p>
+
+
+
+<p><strong>Le principal enjeu n’est désormais plus uniquement de corriger les vulnérabilités, mais également de déterminer combien d’organisations ont déjà été compromises avant d’avoir pu sécuriser leurs infrastructures.</strong></p>
+
+
+
+
+				</div></div></div>
+      </article>
+    </main>
+  </body>
+  </html>
