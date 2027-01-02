@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101214">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="manifest" href="../manifest.json">
+    <title>Microsoft Outlook : une faille critique permet d’accéder à vos emails — Actualités</title>
+    <link type="text/css" rel="stylesheet" href="../styles.css" media="all">
+  </head>
+  <body>
+    <main class="container mb-3" style="max-width: 700px;">
+      <p style="margin-top: 1rem;"><a href="../index.html">&larr; Retour aux actualités</a></p>
+      <article>
+        <h1>Microsoft Outlook : une faille critique permet d’accéder à vos emails</h1>
+        <p style="color: var(--bs-gray-600, #6c757d);">Thomas Lazzaroni</p>
+        <p class="small"><a rel="noopener" target="_blank" href="https://www.cyberattaque.org/microsoft-outlook-faille-critique-cve-2026-145693/">Voir l'article original</a></p>
+        <hr>
+        <div class="article-content"><div id="readability-page-1" class="page"><div>
+					
+<p>Microsoft a confirmé, ce dimanche 6 décembre 2026, l’exploitation active d’une nouvelle faille critique affectant Exchange Server, sa solution de messagerie professionnelle. Cette vulnérabilité permet à des pirates informatiques de compromettre la messagerie de leurs victimes à l’aide d’un email piégé, sans avoir besoin de connaître leur mot de passe. Plus inquiétant encore, aucun correctif définitif n’est actuellement disponible.</p>
+
+
+
+<p>Utilisé par de nombreuses entreprises, administrations et collectivités, Microsoft Exchange Server permet aux organisations de gérer leur propre infrastructure de messagerie électronique. Contrairement à Exchange Online, intégré à Microsoft 365, cette solution peut être hébergée directement sur les serveurs d’une organisation ou chez un prestataire externe.</p>
+
+
+
+<p>Référencée sous l’identifiant CVE-2026-145693, cette nouvelle vulnérabilité affiche un score de criticité CVSS de 9,3 sur 10. Microsoft confirme que des pirates informatiques l’exploitent déjà dans le cadre de cyberattaques réelles.</p>
+
+
+
+<h2>Un email piégé pour compromettre une messagerie</h2>
+
+
+
+<p>La vulnérabilité se situe dans Outlook Web Access (OWA), l’interface permettant aux utilisateurs de consulter leur messagerie professionnelle directement depuis un navigateur Internet.</p>
+
+
+
+<p>Pour exploiter cette faille, un pirate informatique peut envoyer un email spécialement conçu à une victime dont la messagerie est hébergée sur un serveur Exchange vulnérable. Il n’a pas besoin de disposer d’un compte au sein de l’organisation ciblée ni de connaître les identifiants de connexion du destinataire.</p>
+
+
+
+<p>Lorsque la victime consulte le message depuis le webmail Outlook, et sous certaines conditions d’interaction, du code JavaScript malveillant peut être exécuté directement dans sa session authentifiée.</p>
+
+
+
+<p>Cette technique, appelée Cross-Site Scripting (XSS), permet au pirate d’effectuer certaines actions dans le contexte de la session de sa victime. Contrairement à une attaque de phishing classique, il n’est donc pas nécessaire de convaincre cette dernière de communiquer son mot de passe sur un faux site Internet.</p>
+
+
+
+<h2>Lire des emails, espionner des entreprises et usurper des identités</h2>
+
+
+
+<p>Les conséquences potentielles de cette vulnérabilité sont particulièrement préoccupantes. En compromettant une session de messagerie professionnelle, un pirate informatique pourrait notamment :</p>
+
+
+
+<ul>
+<li>Consulter les emails professionnels de sa victime ;</li>
+
+
+
+<li>Accéder à des documents et échanges confidentiels ;</li>
+
+
+
+<li>Envoyer des emails en usurpant l’identité de la victime ;</li>
+
+
+
+<li>Intercepter des conversations commerciales ou financières ;</li>
+
+
+
+<li>Organiser des fraudes au virement bancaire ;</li>
+
+
+
+<li>Préparer de nouvelles cyberattaques contre les collaborateurs, clients ou fournisseurs de l’organisation.</li>
+</ul>
+
+
+
+<p>La compromission d’une messagerie professionnelle constitue une porte d’entrée particulièrement intéressante pour les cybercriminels. Une boîte email peut contenir plusieurs années de correspondances, des contrats, des factures, des informations stratégiques ou encore des liens permettant d’accéder à d’autres services numériques.</p>
+
+
+
+<p>Un email frauduleux envoyé depuis le véritable compte d’un dirigeant ou d’un fournisseur présente également un avantage considérable pour les pirates : il peut inspirer davantage confiance à son destinataire et contourner certaines protections habituelles contre le phishing.</p>
+
+
+
+<h2>Des versions de Microsoft Exchange définitivement vulnérables</h2>
+
+
+
+<p>La vulnérabilité affecte Microsoft Exchange Server Subscription Edition, la version actuellement maintenue par Microsoft, mais également les anciennes versions Exchange Server 2016 et Exchange Server 2019.</p>
+
+
+
+<p>Pour ces deux dernières, la situation est particulièrement inquiétante. Leur période de support étant terminée, Microsoft indique qu’elles doivent désormais être considérées comme définitivement vulnérables à cette faille en l’absence de correctif prévu.</p>
+
+
+
+<p>Les organisations qui continuent d’utiliser ces anciennes infrastructures sont invitées à migrer vers une version maintenue de la solution.</p>
+
+
+
+<p>Microsoft précise toutefois que son service Exchange Online, intégré à Microsoft 365, n’est pas concerné par cette vulnérabilité. Tous les utilisateurs d’Outlook ne sont donc pas exposés à cette nouvelle menace.</p>
+
+
+
+<h2>Une méthode d’attaque déjà utilisée par des hackers russes</h2>
+
+
+
+<p>Cette nouvelle faille rappelle une précédente vulnérabilité révélée en mai 2026. Référencée sous l’identifiant CVE-2026-42897, elle affectait également Outlook Web Access et permettait l’exécution de code malveillant dans le navigateur des victimes.</p>
+
+
+
+<p>Quelques semaines plus tard, des chercheurs en cybersécurité avaient documenté son exploitation par un groupe de pirates informatiques lié à la Russie, connu notamment sous les noms de Laundry Bear et Void Blizzard.</p>
+
+
+
+<p>Ces hackers avaient notamment développé un dispositif baptisé OWAReaper, destiné à maintenir un accès durable aux messageries compromises.</p>
+
+
+
+<p>Microsoft indique aujourd’hui que la mesure de protection utilisée contre cette nouvelle vulnérabilité est identique à celle déployée en mai dernier. Rien ne permet cependant, à ce stade, d’attribuer les nouvelles attaques au même groupe de pirates informatiques.</p>
+
+
+
+<h2>Microsoft ne dispose toujours pas de correctif définitif</h2>
+
+
+
+<p>Face à l’exploitation active de cette vulnérabilité, Microsoft a déployé une mesure de protection d’urgence reposant sur une politique de sécurité permettant de restreindre l’exécution de scripts dans le navigateur.</p>
+
+
+
+<p>Cette protection temporaire peut être appliquée automatiquement sur les serveurs Exchange compatibles disposant du service de mitigation d’urgence de Microsoft. Les administrateurs sont néanmoins invités à vérifier qu’elle est effectivement active sur l’ensemble de leurs infrastructures.</p>
+
+
+
+<p>Cette solution présente également plusieurs limites. Elle peut perturber l’affichage de certaines images dans les emails, empêcher l’impression de calendriers depuis le webmail ou provoquer des dysfonctionnements dans certaines fonctionnalités d’Outlook.</p>
+
+
+
+<p>Elle ne protège pas non plus les sessions ouvertes depuis Internet Explorer ou depuis Microsoft Edge utilisé en mode de compatibilité Internet Explorer.</p>
+
+
+
+<p>Microsoft travaille actuellement sur un correctif définitif pour Exchange Server Subscription Edition.</p>
+
+
+
+<h2>Les entreprises et administrations françaises potentiellement exposées</h2>
+
+
+
+<p>En France, de nombreuses organisations continuent d’exploiter leurs propres infrastructures de messagerie, notamment pour des raisons de confidentialité, de maîtrise de leurs données ou de compatibilité avec leurs systèmes informatiques existants.</p>
+
+
+
+<p>Cette nouvelle vulnérabilité rappelle toutefois que l’hébergement de ses propres services numériques implique également de disposer des ressources humaines et techniques nécessaires pour assurer leur sécurité, particulièrement lorsque des failles sont exploitées avant même la publication d’un correctif.</p>
+
+
+
+<p>Au 7 décembre 2026, Microsoft n’a communiqué ni le nombre d’organisations déjà victimes de ces attaques, ni leur localisation géographique, ni l’identité des pirates informatiques à l’origine de leur exploitation.</p>
+
+
+
+<p>Les organisations utilisant Microsoft Exchange Server sont invitées à vérifier sans attendre l’application des mesures de protection recommandées par l’éditeur.</p>
+				</div></div></div>
+      </article>
+    </main>
+  </body>
+  </html>

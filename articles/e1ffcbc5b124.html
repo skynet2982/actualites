@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+  <html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101214">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%B0%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+    <link rel="manifest" href="../manifest.json">
+    <title>J&rsquo;ai crée trois widgets Android sur mesure avec Claude en 45 minutes : ce qui marche et ce qui coince — Actualités</title>
+    <link type="text/css" rel="stylesheet" href="../styles.css" media="all">
+  </head>
+  <body>
+    <main class="container mb-3" style="max-width: 700px;">
+      <p style="margin-top: 1rem;"><a href="../index.html">&larr; Retour aux actualités</a></p>
+      <article>
+        <h1>J&rsquo;ai crée trois widgets Android sur mesure avec Claude en 45 minutes : ce qui marche et ce qui coince</h1>
+        <p style="color: var(--bs-gray-600, #6c757d);">Grégoire Huvelin</p>
+        <p class="small"><a rel="noopener" target="_blank" href="https://www.frandroid.com/culture-tech/intelligence-artificielle/3368007_jai-cree-trois-widgets-android-sur-mesure-avec-claude-en-45-minutes-ce-qui-marche-et-ce-qui-coince">Voir l'article original</a></p>
+        <hr>
+        <div class="article-content"><div id="readability-page-1" class="page"><div>
+                                    
+                                
+
+<div>
+<p>En une session d’environ 45 minutes, et sans écrire une ligne de code, Claude m’a créé trois widgets d’écran d’accueil sur mesure pour mon smartphone Android : un pour le vélo, une idée de dîner chaque soir et un radar des avions qui survolent le quartier. Voici comment s’est déroulée cette session, des premières idées aux limites rencontrées, en passant par les modifications demandées en cours de route.</p>
+</div>
+
+
+<figure><a href="https://images.frandroid.com/wp-content/uploads/2026/12/widgets-meteo-diner-et-avions-sur-fond-violet.png" rel="noopener"><img decoding="async" loading="eager" width="1200" height="675" src="https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/widgets-meteo-diner-et-avions-sur-fond-violet.png?resize=1200&amp;key=1ea2adea" alt="" srcset="https://images.frandroid.com/wp-content/uploads/2026/12/widgets-meteo-diner-et-avions-sur-fond-violet-1200x675.png 1200w, https://images.frandroid.com/wp-content/uploads/2026/12/widgets-meteo-diner-et-avions-sur-fond-violet-768x432.png 768w, https://images.frandroid.com/wp-content/uploads/2026/12/widgets-meteo-diner-et-avions-sur-fond-violet-928x522.png 928w, https://images.frandroid.com/wp-content/uploads/2026/12/widgets-meteo-diner-et-avions-sur-fond-violet-300x169.png 300w" sizes="(max-width: 1200px) 100vw, 1200px"></a></figure>
+
+
+
+<p>Depuis l’application Claude sur Android, il est désormais possible demander à l’assistant <a href="https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3364983_claude-peut-desormais-creer-des-widgets-sur-mesure-sur-iphone-et-android-avec-un-simple-prompt">de créer un widget pour l’écran d’accueil de son téléphone</a> – c’est actuellement en bêta pour les comptes payants.</p>
+
+
+
+<p>Il suffit de décrire dans la conversation ce qu’on souhaite afficher, et Claude se charge de concevoir le widget. J’ai essayé cette nouvelle fonction sans idée précise au départ : la session a donc commencé par une recherche d’idées plutôt que par une commande.</p>
+
+
+<h2>Partir des idées plutôt que d’un cahier des charges</h2>
+
+
+
+<p>La première demande adressée à Claude consistait à me dresser une liste d’idées. Dans la première série figurait « Je roule ? », un widget qui indique s’il est raisonnable de prendre le vélo dans les heures qui viennent en fonction de la météo. </p>
+
+
+
+<p>La deuxième idée, « On mange quoi ce soir ? », me propose un plat chaque jour, tandis qu’« Au-dessus de chez moi » recense les avions qui survolent le quartier.</p>
+
+
+
+<h3>« Je roule&nbsp;? », un verdict pour les trois prochaines heures</h3>
+
+
+
+<p>Le premier widget répond à une question simple, avec trois verdicts possibles pour les heures à venir : « En selle », accompagné d’une coche verte, « Prudence » ou « Métro ». Claude a lui-même fixé les seuils qui déterminent ce verdict, à partir de la pluie, de la probabilité de pluie, des rafales de vent et du risque de gel.</p>
+
+
+
+<p>Sous le verdict, une frise colorée couvre les douze prochaines heures, et un petit vélo vient se poser sur le premier créneau favorable.</p>
+
+
+
+<figure><a href="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163909-one-ui-home.jpg" rel="noopener"><img loading="lazy" decoding="async" width="525" height="1180" src="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163909-one-ui-home.jpg" alt="" srcset="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163909-one-ui-home.jpg 525w, https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163909-one-ui-home-300x674.jpg 300w" sizes="auto, (max-width: 525px) 100vw, 525px"></a></figure>
+
+
+
+<p>Les prévisions proviennent d’Open-Meteo, un service qui choisit le modèle météo le plus précis selon le lieu. En France, il s’agit des modèles AROME et ARPEGE de Météo-France.</p>
+
+
+
+<h3>« On mange quoi ce soir&nbsp;? », un plat par jour</h3>
+
+
+
+<p>Chaque jour, l’assistant propose un plat simple, de saison et pour deux personnes, en tenant compte des goûts du foyer : ni poisson, ni fromage de chèvre ou de brebis. Le temps de préparation s’affiche au centre d’une « assiette » ronde, et la liste des ingrédients se trouve juste en dessous.</p>
+
+
+
+<figure><a href="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163917-one-ui-home.jpg" rel="noopener"><img loading="lazy" decoding="async" width="520" height="1147" src="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163917-one-ui-home.jpg" alt="" srcset="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163917-one-ui-home.jpg 520w, https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163917-one-ui-home-300x662.jpg 300w" sizes="auto, (max-width: 520px) 100vw, 520px"></a></figure>
+
+
+
+<p>Si la proposition ne plaît pas, un bouton « Shuffle » permet d’en tirer une autre. Pour éviter de retomber sur les mêmes plats, le widget exclut les dix derniers qu’il a suggérés. Chaque idée générée est toutefois décomptée des limites d’utilisation de l’abonnement Claude, et un widget ne peut pas interroger Claude plus de 30 fois par jour.</p>
+
+
+
+<h3>Au-dessus de chez moi, un radar des avions</h3>
+
+
+
+<p>Le troisième widget indique combien d’avions se trouvent dans un rayon d’environ 15 km et les place sur un radar selon leur direction et leur distance. Pour chaque vol, une liste indique la compagnie, le trajet avec ses aéroports de départ et d’arrivée, l’altitude et la distance. Toucher un vol ouvre sa position sur une carte en direct.</p>
+
+
+
+<figure><a href="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163926-one-ui-home.jpg" rel="noopener"><img loading="lazy" decoding="async" width="1012" height="592" src="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163926-one-ui-home.jpg" alt="" srcset="https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163926-one-ui-home.jpg 1012w, https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163926-one-ui-home-768x449.jpg 768w, https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163926-one-ui-home-928x543.jpg 928w, https://images.frandroid.com/wp-content/uploads/2026/12/aiselect-20261216-163926-one-ui-home-300x175.jpg 300w" sizes="auto, (max-width: 1012px) 100vw, 1012px"></a></figure>
+
+
+
+<p>Les positions viennent d’adsb.lol, un réseau communautaire, et les trajets d’une autre base de données, adsbdb.</p>
+
+
+
+<h2>Quatre tailles, le mode sombre et des mises à jour espacées</h2>
+
+
+
+<p>Les trois widgets s’adaptent à quatre tailles différentes ainsi qu’au mode sombre. Ils se mettent à jour à des rythmes différents : toutes les 15 minutes pour les avions, toutes les 30 minutes pour la météo et toutes les quatre heures pour le repas. </p>
+
+
+<h2>Le déroulé de la session</h2>
+
+
+
+<p>Après les quatre minutes de recherche d’idées, Claude a créé les trois widgets entre 15h57 et 16h11. Le reste de la session a servi à les ajuster. De 16h15 à 16h20, la localisation en direct a été remplacée par des lieux enregistrés, puis, entre 16h21 et 16h25, le radar s’est enrichi des aéroports de départ et d’arrivée. La refonte du design a occupé la dernière partie, de 16h28 à 16h38. Du premier message à la dernière version, il s’est écoulé environ 45 minutes.</p>
+
+
+
+<h3>Les modifications demandées</h3>
+
+
+
+<p>La première demande de modification portait sur la localisation en direct pour « Je roule ? » et le radar des avions.  Mais Claude m’a expliqué qu’un widget n’a pas accès au GPS et a proposé à la place des lieux enregistrés.</p>
+
+
+
+<p>Le radar n’indiquait pas non plus d’où partaient ni où allaient les avions. Claude a ajouté ces informations en s’appuyant sur une base de données communautaire, en quelques minutes.</p>
+
+
+
+<figure><a href="https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home.jpg" rel="noopener"><img loading="lazy" decoding="async" width="785" height="1700" src="https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-785x1700.jpg" alt="" srcset="https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-785x1700.jpg 785w, https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-768x1664.jpg 768w, https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-709x1536.jpg 709w, https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-945x2048.jpg 945w, https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-928x2011.jpg 928w, https://images.frandroid.com/wp-content/uploads/2026/12/screenshot-20261216-163857-one-ui-home-300x650.jpg 300w" sizes="auto, (max-width: 785px) 100vw, 785px"></a></figure>
+
+
+
+<p>Le changement le plus important a concerné l’apparence des widgets. J’ai trouvé la première version des trois widgets un poil trop sage visuellement. Claude a répondu à cette remarque en proposant une idée visuelle propre à chaque widget : la frise et le vélo pour la météo, l’assiette ronde pour le repas et le radar pour les avions. Cette refonte a été la phase d’ajustement la plus longue, une dizaine de minutes.</p>
+
+
+
+<p>Claude a également corrigé plusieurs défauts de lui-même, sans qu’il soit nécessaire de les signaler : des textes coupés lorsque la taille de la police est agrandie, des contrastes trop faibles en mode sombre et des éléments qui se chevauchaient. Il a lancé une passe de vérification avant chaque nouvelle version.</p>
+
+
+<h2>Les limites</h2>
+
+
+
+<p>La première limite tient à la nature même d’un widget : il se rafraîchit à intervalles réguliers, sans les droits d’une application. Il n’a pas accès à la localisation, ne peut pas envoyer de notification ni émettre de son. L’ajout de lieux enregistrés en est la conséquence directe.</p>
+
+
+
+<p>La deuxième limite concerne la qualité des données communautaires. Le radar reste utile, mais les trajets affichés ne sont pas toujours fiables.</p>
+
+
+
+<p>Pour la météo, Claude n’a pas pu tester le widget avec des données en direct pendant sa création. Le verdict vélo repose par ailleurs sur des seuils fixés arbitrairement par Claude, qui ne correspondront pas forcément à la tolérance de chacun face à la pluie ou au vent.</p>
+
+
+
+<p>Le widget repas dépend directement de Claude, et chaque nouvelle idée consomme des tokens, ce qui n’est pas le cas des deux autres. Enfin, pour que les trois widgets continuent de se mettre à jour, il faut garder l’application Claude à jour et l’ouvrir, en étant connecté à Internet, au moins une fois par semaine.</p>
+
+
+
+<h3>Bilan</h3>
+
+
+
+<p>Trois ressentis ressortent de cette session : la rapidité avec laquelle les widgets ont été créés, la qualité honorable de leur rendu et la façon dont Claude a être forcé de proposition sur le design au lieu de se contenter d’appliquer des simples demandes. </p>
+
+
+
+<p>Il reste des points à améliorer, à commencer par la fiabilité de certaines sources de données et l’absence de localisation en direct, qui oblige à passer par des lieux enregistrés. La fonction s’adresse à ceux qui veulent un widget que les applications du marché ne proposent pas, sans avoir à apprendre à coder.</p>
+
+
+
+<p>Pour en profiter, il faut un abonnement payant : Claude Pro, la formule la moins chère, coûte 18 euros hors taxes par mois, soit 21,60 euros TTC (15 euros HT par mois en formule annuelle). Côté smartphone, il faut Android 12 ou plus récent, avec Android System WebView 140 ou plus récent.</p>
+<hr>            </div></div></div>
+      </article>
+    </main>
+  </body>
+  </html>
